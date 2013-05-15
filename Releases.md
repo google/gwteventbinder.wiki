@@ -1,0 +1,1 @@
+Current release: [eventbinder-1.0.0.jar](https://github.com/google/gwteventbinder/wiki/jars/eventbinder-1.0.0.jar)
